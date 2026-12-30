@@ -2,6 +2,8 @@
 
 This repository contains the Android Gradle export for the Realm Wardens Unity application. The Unity source project remains in [SpatialSurvivorUnity](https://github.com/ultimetamr/SpatialSurvivorUnity).
 
+This export uses a new application ID for the new Vibe Lab listing. Before generating a future export from the Unity source project, set its Android application identifier to `com.ultimetamr.realmwardens` so subsequent builds keep the same package name.
+
 ## Build configuration
 
 - Application ID: `com.ultimetamr.realmwardens`
